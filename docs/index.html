@@ -1,158 +1,71 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Visualizações interativas para Cálculo II</title>
-  <link rel="stylesheet" href="assets/site.css">
-</head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arthur Miranda do Espírito Santo · Matemática Aplicada | UFRGS</title>
+<meta name="description" content="Caderno de Arthur Miranda do Espírito Santo, IME/UFRGS. Visualizações de Cálculo II, métodos numéricos, pesquisa e orientações.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="assets/caderno.css">
+<script defer src="assets/caderno.js"></script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <body>
-  <main>
-    <header>
-      <h1>Visualizações interativas para Cálculo II</h1>
-      <p class="lead">
-        Uma coleção de visualizações interativas para discutir funções vetoriais, campos de forças, gráficos, planos tangentes,
-        pontos críticos, regiões, sólidos, integrais duplas, integrais triplas e mudanças de coordenadas. Arraste com o mouse ou com o dedo para girar.
-      </p>
-    </header>
-
-    <p class="hint">
-      No celular: use um dedo para girar, dois dedos para aproximar/afastar. Se ficar pesado,
-      recarregue a página e evite muitas abas abertas.
-    </p>
-
-    <section class="grid">
-      <article class="card">
-        <h3>Funções vetoriais: curvas 2D e 3D</h3>
-        <p>
-          20 exemplos interativos: circunferências orientadas, elipses, cicloides, cúspides, Lissajous,
-          hélices, cúbica torcida, interseções de superfícies e nó tórico. Percorra cada curva com
-          o parâmetro, visualize os vetores posição, velocidade e aceleração, retas tangentes,
-          rapidez e curvatura.
-        </p>
-        <a class="button" href="vetoriais/curvas.html">Explorar curvas e derivadas</a>
-      </article>
-
-      <article class="card">
-        <h3>Campos vetoriais e aplicações na Física</h3>
-        <p>
-          24 exemplos em 2D e 3D: campos constantes, gradientes, fontes, vórtices, escoamentos,
-          oscilador harmônico, gravitação, Lei de Coulomb, dipolos elétricos e campo magnético
-          de um fio. Compare as setas, os sinais de carga e as linhas integrais.
-        </p>
-        <a class="button" href="vetoriais/campos.html">Explorar campos e leis físicas</a>
-      </article>
-      <article class="card">
-        <h3>Fatias em integrais duplas</h3>
-        <p>
-          Um exemplo introdutório e exemplos da Lista 4 com a superfície <code>z = f(x,y)</code>, a região no plano
-          <code>xy</code> e uma fatia móvel. Alterne entre <code>x</code> fixo e <code>y</code> fixo
-          para visualizar as duas ordens de integração.
-        </p>
-        <a class="button" href="superficies/fatias_integrais_duplas.html">Abrir fatias 3D</a>
-      </article>
-
-      <article class="card">
-        <h3>Coordenadas polares e superfícies</h3>
-        <p>
-          Transformação <code>(r,θ) → (x,y)</code>, superfícies polares elementares e vários exemplos 3D:
-          esfera inteira, paraboloide, cone circular, quarto de disco, cone sobre círculo deslocado, cardioide e espiral.
-        </p>
-        <a class="button" href="superficies/coordenadas_polares.html">Abrir visualizações polares</a>
-      </article>
-
-      <article class="card">
-        <h3>Integrais triplas: cilíndricas e esféricas</h3>
-        <p>
-          Visualize diretamente regiões em coordenadas cilíndricas e esféricas, com sliders para
-          raio e ângulos notáveis. Inclui os elementos de volume <code>r dr dθ dz</code> e
-          <code>ρ² senφ dρ dφ dθ</code>, além do caso cartesiano para comparação.
-        </p>
-        <a class="button" href="superficies/coordenadas_cilindricas_esfericas.html">Abrir integrais triplas</a>
-      </article>
-
-      <article class="card">
-        <h3>Graficador de equações polares</h3>
-        <p>
-          Digite <code>r = f(t)</code> usando <code>t</code> no lugar de θ e escolha o intervalo.
-          O graficador converte para <code>x = r cos(t)</code>, <code>y = r sen(t)</code> e traça a curva
-          sobre uma malha polar.
-        </p>
-        <a class="button" href="superficies/graficador_polar.html">Abrir graficador polar</a>
-      </article>
-
-      <article class="card">
-        <h3>Lista — integrais duplas</h3>
-        <p>
-          As 12 integrais da lista atual, com a superfície <code>z=f(x,y)</code> recortada pela região
-          de integração. Inclui retângulos, regiões entre curvas, troca de ordem e coordenadas polares.
-        </p>
-        <a class="button" href="integrais/duplas.html">Abrir visualizações da lista</a>
-      </article>
-
-      <article class="card">
-        <h3>Lista — integrais triplas</h3>
-        <p>
-          Os 12 domínios tridimensionais da lista atual, incluindo caixas, tetraedro, cilindro parabólico,
-          cone, paraboloides e esfera. O interior pode ser colorido pelo integrando ou pela densidade.
-        </p>
-        <a class="button" href="integrais/triplas.html">Abrir visualizações da lista</a>
-      </article>
-
-      <article class="card">
-        <h3>Paraboloide elíptico</h3>
-        <p><code>z = x² + y²</code>. Bom para discutir mínimo local, curvas de nível e simetria.</p>
-        <a class="button" href="superficies/paraboloide.html">Abrir superfície</a>
-      </article>
-
-      <article class="card">
-        <h3>Superfície de sela</h3>
-        <p><code>z = x² - y²</code>. Exemplo clássico de ponto crítico que não é extremo.</p>
-        <a class="button" href="superficies/sela.html">Abrir superfície</a>
-      </article>
-
-      <article class="card">
-        <h3>Plano tangente</h3>
-        <p>Paraboloide com plano tangente em um ponto. Útil para linearização.</p>
-        <a class="button" href="superficies/plano_tangente.html">Abrir superfície</a>
-      </article>
-
-      <article class="card">
-        <h3>Sólido sob uma superfície</h3>
-        <p>Visualização do volume sob <code>z = 4 - x² - y²</code> sobre uma região circular.</p>
-        <a class="button" href="superficies/solido_paraboloide.html">Abrir superfície</a>
-      </article>
-
-      <article class="card">
-        <h3>Campo radial</h3>
-        <p><code>F(x,y,z) = (x,y,z)</code>. Fonte na origem.</p>
-        <a class="button" href="superficies/campo_radial.html">Abrir campo</a>
-      </article>
-
-      <article class="card">
-        <h3>Campo rotacional</h3>
-        <p><code>F(x,y,z) = (-y,x,0)</code>. Giro em torno do eixo z.</p>
-        <a class="button" href="superficies/campo_rotacional_z.html">Abrir campo</a>
-      </article>
-
-      <article class="card">
-        <h3>Campo helicoidal</h3>
-        <p><code>F(x,y,z) = (-y,x,1)</code>. Giro com subida.</p>
-        <a class="button" href="superficies/campo_helicoidal.html">Abrir campo</a>
-      </article>
-
-      <article class="card">
-        <h3>Campo gradiente</h3>
-        <p><code>F = ∇(x² + y² + z²)</code>. Exemplo conservativo.</p>
-        <a class="button" href="superficies/campo_gradiente_quadratico.html">Abrir campo</a>
-      </article>
-    </section>
-
-    <h2>Como isto foi feito</h2>
-    <p>
-      As figuras incluem páginas geradas com Python + Plotly e laboratórios interativos implementados com JavaScript + Plotly.
-      O site pode ser publicado pelo GitHub Pages a partir da pasta <code>docs/</code>.
-    </p>
-  </main>
-</body>
-</html>
+<header><a href="#inicio" class="brand"><i>∂</i> Arthur Miranda do Espírito Santo</a><a href="#calculo" class="quick">Cálculo II ↗</a></header>
+<nav aria-label="Índice do caderno"><a href="#inicio">Início</a><a href="#pesquisa">Pesquisa</a><a href="#ensino">Ensino</a><a href="#orientacoes">Orientações</a><a href="#laboratorio">Laboratório virtual</a><a href="#publicacoes">Publicações</a><a href="#sobre">Sobre mim</a></nav>
+<main>
+<section id="inicio">
+<article><small>UFRGS &nbsp; / &nbsp; IME</small>
+<h1>Arthur Miranda<br>do Espírito Santo</h1>
+<p class="note">Matemática Aplicada</p>
+<p>Sou professor do Instituto de Matemática e Estatística da Universidade Federal do Rio Grande do Sul. Estudo métodos numéricos para equações diferenciais parciais.</p>
+<p>Uma das perguntas que orientam meu trabalho é como representar, numa malha finita, uma onda que muda de forma e pode até se tornar descontínua.</p>
+<div class="refs"><a href="mailto:arthurmes@ufrgs.br">E-mail</a><a href="https://lattes.cnpq.br/3410806957586253">Lattes</a><a href="https://orcid.org/0000-0002-2240-5506">ORCID</a><a href="https://github.com/arthurmes">GitHub</a></div></article>
+<article><small>Experimento &nbsp; / &nbsp; 01</small><h2>Como nasce um choque?</h2>
+<svg viewBox="0 0 440 228" role="img" aria-label="Características da equação de Burgers à esquerda alcançam a frente de choque em x igual a t sobre dois. À direita as características são verticais.">
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6" fill="none" stroke="currentColor"/></marker></defs>
+<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 192 Q190 190 422 192 M180 208 Q179 99 180 12" marker-end="url(#arrow)"/>
+<path d="M20 191L190 21 M44 191L214 21 M68 191L238 21 M92 191L262 21 M116 191L244 63 M140 191L220 111 M164 191L196 159 M196 191V159 M220 191V111 M244 191V63 M268 191V21 M292 191V21 M316 191V21 M340 191V21 M364 191V21 M388 191V21" opacity=".7"/>
+<path d="M180 191L265 21" stroke="var(--red)" stroke-width="4"/>
+</g><g font-size="23"><text x="419" y="213">x</text><text x="162" y="17">t</text><text x="62" y="217">u = 1</text><text x="294" y="217">u = 0</text><text transform="translate(221 95) rotate(-63)" fill="var(--red)">choque</text></g></svg>
+<p>À esquerda, as características avançam com velocidade 1. À direita, ficam paradas. A frente que as reúne avança com velocidade \(1/2\).</p>
+<a class="go" href="#laboratorio">Testar outros valores →</a>
+<div class="list"><a href="#calculo">Cálculo II · 16 visualizações</a><a href="#pesquisa">Projetos de pesquisa</a></div></article></section>
+<section id="pesquisa"><article><small>Pesquisa / Métodos</small><h2>Leis de conservação</h2>
+<p>Num volume de controle, a variação da quantidade armazenada depende do fluxo pelas fronteiras e das fontes no interior.</p>
+<div class="math">\[ \partial_t U + \nabla\cdot F(U)=S(U,x) \]</div>
+<h3>Volumes finitos</h3><p>Investigo esquemas lagrangiano-eulerianos que acompanham o movimento de fronteiras e projetam as quantidades conservadas de volta à malha fixa.</p>
+<h3>Relaxação e fluxos numéricos</h3><p>Estudo maneiras de aproximar o fluxo entre células, incluindo modelos de relaxação e redes neurais treinadas com soluções de problemas de Riemann.</p></article>
+<article><small>Pesquisa / Aplicações</small><h2>Água em movimento</h2>
+<h3>Canais e lagos</h3><p>Nos modelos de águas rasas, a geometria do fundo influencia a dinâmica. Um teste simples para um método numérico é verificar se uma superfície livre horizontal permanece em repouso sobre um fundo irregular.</p>
+<div class="math">\[ h(x)+b(x)=C,\qquad q(x)=0 \]</div>
+<p>Na modelagem do Guaíba, estudo como passar de dados batimétricos a seções transversais para comparar descrições em uma e duas dimensões.</p>
+<h3>Meios porosos</h3><p>O transporte de fluidos em meios porosos motiva o estudo de fluxos não convexos e de frentes de saturação.</p><a class="go" href="#publicacoes">Ler trabalhos →</a></article></section>
+<section id="ensino"><article><small>Ensino / Graduação</small><h2>Cálculo II</h2><p class="note">MAT01354</p><p>Comece com uma curva no espaço. Varie o parâmetro, observe o vetor velocidade e compare a direção desse vetor com a reta tangente.</p><div class="list"><a href="vetoriais/curvas.html">Funções vetoriais: curvas 2D e 3D</a><a href="vetoriais/campos.html">Campos vetoriais e aplicações na Física</a><a href="superficies/fatias_integrais_duplas.html">Fatias em integrais duplas</a></div><a class="go" href="#calculo">Ver as 16 visualizações →</a></article>
+<article><small>Ensino / Pós-graduação</small><h2>Análise e aproximação</h2><h3>Introdução à Análise Abstrata</h3><p>Espaços normados, operadores lineares e convergência dão uma linguagem comum para discutir aproximações de funções.</p><h3>Uma questão para investigar</h3><p>Desloque um degrau de altura 1 por uma distância \(\varepsilon>0\). A diferença entre os perfis vale 1 apenas num intervalo de comprimento \(\varepsilon\).</p><div class="math">\[\|e\|_1=\varepsilon,\quad \|e\|_2=\sqrt{\varepsilon},\quad \|e\|_\infty=1.\]</div><p>Em que sentido a aproximação melhora quando o deslocamento tende a zero?</p><a class="go" href="#laboratorio">Observar a frente numérica →</a></article></section>
+<section id="calculo"><article><small>MAT01354 / Cálculo II</small><h2>Curvas e superfícies</h2><div class="list"><a href="vetoriais/curvas.html">Funções vetoriais: curvas 2D e 3D</a><a href="vetoriais/campos.html">Campos vetoriais e aplicações na Física</a><a href="superficies/paraboloide.html">Paraboloide elíptico</a><a href="superficies/sela.html">Superfície de sela</a><a href="superficies/plano_tangente.html">Plano tangente</a><a href="superficies/solido_paraboloide.html">Sólido sob uma superfície</a><a href="superficies/campo_radial.html">Campo radial</a><a href="superficies/campo_rotacional_z.html">Campo rotacional</a><a href="superficies/campo_helicoidal.html">Campo helicoidal</a><a href="superficies/campo_gradiente_quadratico.html">Campo gradiente</a></div></article>
+<article><small>MAT01354 / Cálculo II</small><h2>Integração</h2><div class="list"><a href="superficies/fatias_integrais_duplas.html">Fatias em integrais duplas</a><a href="integrais/duplas.html">Lista — integrais duplas</a><a href="superficies/coordenadas_polares.html">Coordenadas polares e superfícies</a><a href="superficies/graficador_polar.html">Graficador de equações polares</a><a href="superficies/coordenadas_cilindricas_esfericas.html">Integrais triplas: cilíndricas e esféricas</a><a href="integrais/triplas.html">Lista — integrais triplas</a></div><h3>Uma sugestão</h3><p>Nas fatias, fixe primeiro \(x\) e depois \(y\). Em qual ordem a descrição da região exige menos subdivisões?</p><a href="visualizacoes.html">Índice com descrições completas ↗</a></article></section>
+<section id="orientacoes"><article><small>Orientações / Graduação</small><h2>Iniciação científica</h2><p>Uma maneira de começar é escolher um problema cuja solução conhecemos e investigar o que a discretização altera.</p><h3>Choques e rarefações</h3><p>Compare as soluções exata e numérica de Burgers. Mantenha o tempo fixo e dobre o número de células. O que acontece com a largura da transição?</p><h3>Ondas em águas rasas</h3><p>Com o ANUGA, uma experiência inicial é perturbar a superfície de uma lagoa retangular e acompanhar a propagação da onda e a conservação do volume.</p><a href="https://anuga.readthedocs.io/">Documentação do ANUGA ↗</a></article>
+<article><small>Orientações / Pós-graduação</small><h2>Projetos de pesquisa</h2><h3>Geometria do Guaíba</h3><p>Como representar uma seção irregular por uma família de trapézios sem perder a relação entre nível da água e área molhada? A questão liga dados reais, geometria e leis de balanço.</p><h3>Métodos numéricos para EDPs</h3><p>Outros temas incluem estabilidade, preservação de equilíbrios, estudos de convergência e implementação paralela de esquemas de volumes finitos.</p><h3>Interesse em orientação?</h3><p>Escreva contando qual é teu curso, que disciplinas já cursaste e que problema gostarias de estudar.</p><a href="mailto:arthurmes@ufrgs.br?subject=Orienta%C3%A7%C3%A3o">arthurmes@ufrgs.br ↗</a></article></section>
+<section id="laboratorio"><article><small>Laboratório virtual / 01</small><h2>Equação de Burgers</h2>
+<div class="math">\[ u_t+\left(\frac{u^2}{2}\right)_x=0 \]</div>
+<p>Em \(t=0\), dois estados constantes se encontram em \(x=0\). Escolha os valores de cada lado.</p>
+<div class="buttons"><button id="shock">Choque</button><button id="fan">Rarefação</button><button id="still">Choque parado</button></div>
+<label>Esquerda <input id="left" type="range" min="-1" max="1" step=".1" value="1"><output id="lo"></output></label>
+<label>Direita <input id="right" type="range" min="-1" max="1" step=".1" value="0"><output id="ro"></output></label>
+<label>Tempo <input id="time" type="range" min="0" max=".75" step=".01" value=".55"><output id="to"></output></label>
+<label>Malha <select id="mesh"><option>40</option><option selected>80</option><option>160</option><option>320</option></select> células</label>
+<p>O esquema de Rusanov usa volumes finitos de primeira ordem, no intervalo [−1, 1], com CFL de até 0,8 e extrapolação constante nas bordas.</p></article>
+<article><small>Problema de Riemann / Perfil</small><h2 id="kind">Choque</h2>
+<svg viewBox="0 0 430 272" id="plot" role="img" aria-label="Perfil de u em função de x"><path d="M30 18V240H410M30 129H410M220 18V240" fill="none" stroke="#827e76" stroke-width="1"/>
+<g font-size="18"><text x="12" y="15">u</text><text x="413" y="245">x</text><text x="10" y="33">1</text><text x="9" y="135">0</text><text x="3" y="234">−1</text><text x="20" y="261">−1</text><text x="215" y="261">0</text><text x="405" y="261">1</text></g>
+<path id="num" fill="none" stroke="var(--red)" stroke-width="3"/><path id="exact" fill="none" stroke="currentColor" stroke-width="2.3" stroke-dasharray="7 4"/></svg>
+<div class="buttons"><b>┄ Exata</b><b style="color:var(--red)">━ Rusanov</b></div><p id="result" aria-live="polite"></p><p id="tip"></p>
+<a href="#calculo">Explorar também os laboratórios de Cálculo II →</a></article></section>
+<section id="publicacoes"><article><small>Publicações / Seleção</small><h2>Artigos</h2>
+<h3>Ciência e Natura</h3><p><a href="https://doi.org/10.5902/2179460X94845" lang="en">A finite volume application of ANN-Flux to scalar conservation laws</a></p><p>Uso de redes neurais na aproximação do fluxo numérico em esquemas do tipo Godunov.</p>
+<h3>Revista UIS Ingenierías · 2018</h3><p><a href="https://doi.org/10.18273/revuin.v17n1-2018018" lang="en">Lagrangian-Eulerian approximation methods for balance laws and hyperbolic conservation laws</a></p><p>Métodos lagrangiano-eulerianos para leis de conservação e problemas com termos de fonte.</p></article>
+<article><small>Publicações / Congressos</small><h2>Trabalhos em eventos</h2><h3>CNMAC · 2026</h3><p><a href="https://proceedings.science/proceedings/cnmac-2026/paper/227051?lang=pt-br">ANN-Flux Method for Solving Nonlinear Scalar Conservation Laws: Primal Aspects</a></p><h3>CNMAC · 2025</h3><p><a href="https://proceedings.science/cnmac-2025/papers/ann-flux-method-for-nonconvex-fluxes-in-riemann-problems?lang=en">ANN-Flux Method for Nonconvex Fluxes in Riemann Problems</a></p><h3>SBMAC</h3><p><a href="https://proceedings.sbmac.emnuvens.com.br/sbmac/article/view/2065">A conservative Lagrangian-Eulerian finite volume approximation method for balance law problems</a></p><a class="go" href="https://lattes.cnpq.br/3410806957586253">Produção completa no Lattes ↗</a></article></section>
+<section id="sobre"><article><small>Sobre mim / Trajetória</small><h2>Arthur Miranda<br>do Espírito Santo</h2><p>Sou professor do Departamento de Matemática Pura e Aplicada do Instituto de Matemática e Estatística da UFRGS, em Porto Alegre.</p><p>Fiz meu doutorado em Matemática Aplicada na Unicamp, onde estudei formulações numéricas conservativas para modelos hiperbólicos com termos de fonte e problemas de transporte.</p><p>Hoje, minha pesquisa reúne análise numérica, modelagem matemática e computação científica. Também trabalho com dados educacionais para investigar trajetórias escolares e desigualdades.</p></article>
+<article><small>Sobre mim / Contato</small><h2>Onde me encontrar</h2><p>Instituto de Matemática e Estatística<br>Universidade Federal do Rio Grande do Sul<br>Porto Alegre, RS · Brasil</p><a class="go" href="mailto:arthurmes@ufrgs.br">arthurmes@ufrgs.br ↗</a><div class="list"><a href="https://lattes.cnpq.br/3410806957586253">Currículo Lattes</a><a href="https://orcid.org/0000-0002-2240-5506">ORCID · 0000-0002-2240-5506</a><a href="https://github.com/arthurmes">GitHub · arthurmes</a><a href="https://github.com/arthurmes/calculo_II">Código deste site</a></div></article></section>
+</main>
+<footer><a id="prev" href="#inicio">←</a><span id="page"></span><a id="next" href="#pesquisa">→</a></footer>
+</body></html>

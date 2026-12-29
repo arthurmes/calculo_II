@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visualizações interativas para Cálculo II</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Visualizações interativas para Cálculo II</h1>
+      <p class="lead">
+        Uma coleção de visualizações interativas para discutir funções vetoriais, campos de forças, gráficos, planos tangentes,
+        pontos críticos, regiões, sólidos, integrais duplas, integrais triplas e mudanças de coordenadas. Arraste com o mouse ou com o dedo para girar.
+      </p>
+    </header>
+
+    <p class="hint">
+      No celular: use um dedo para girar, dois dedos para aproximar/afastar. Se ficar pesado,
+      recarregue a página e evite muitas abas abertas.
+    </p>
+
+    <section class="grid">
+      <article class="card">
+        <h3>Funções vetoriais: curvas 2D e 3D</h3>
+        <p>
+          20 exemplos interativos: circunferências orientadas, elipses, cicloides, cúspides, Lissajous,
+          hélices, cúbica torcida, interseções de superfícies e nó tórico. Percorra cada curva com
+          o parâmetro, visualize os vetores posição, velocidade e aceleração, retas tangentes,
+          rapidez e curvatura.
+        </p>
+        <a class="button" href="vetoriais/curvas.html">Explorar curvas e derivadas</a>
+      </article>
+
+      <article class="card">
+        <h3>Campos vetoriais e aplicações na Física</h3>
+        <p>
+          24 exemplos em 2D e 3D: campos constantes, gradientes, fontes, vórtices, escoamentos,
+          oscilador harmônico, gravitação, Lei de Coulomb, dipolos elétricos e campo magnético
+          de um fio. Compare as setas, os sinais de carga e as linhas integrais.
+        </p>
+        <a class="button" href="vetoriais/campos.html">Explorar campos e leis físicas</a>
+      </article>
+      <article class="card">
+        <h3>Fatias em integrais duplas</h3>
+        <p>
+          Um exemplo introdutório e exemplos da Lista 4 com a superfície <code>z = f(x,y)</code>, a região no plano
+          <code>xy</code> e uma fatia móvel. Alterne entre <code>x</code> fixo e <code>y</code> fixo
+          para visualizar as duas ordens de integração.
+        </p>
+        <a class="button" href="superficies/fatias_integrais_duplas.html">Abrir fatias 3D</a>
+      </article>
+
+      <article class="card">
+        <h3>Coordenadas polares e superfícies</h3>
+        <p>
+          Transformação <code>(r,θ) → (x,y)</code>, superfícies polares elementares e vários exemplos 3D:
+          esfera inteira, paraboloide, cone circular, quarto de disco, cone sobre círculo deslocado, cardioide e espiral.
+        </p>
+        <a class="button" href="superficies/coordenadas_polares.html">Abrir visualizações polares</a>
+      </article>
+
+      <article class="card">
+        <h3>Integrais triplas: cilíndricas e esféricas</h3>
+        <p>
+          Visualize diretamente regiões em coordenadas cilíndricas e esféricas, com sliders para
+          raio e ângulos notáveis. Inclui os elementos de volume <code>r dr dθ dz</code> e
+          <code>ρ² senφ dρ dφ dθ</code>, além do caso cartesiano para comparação.
+        </p>
+        <a class="button" href="superficies/coordenadas_cilindricas_esfericas.html">Abrir integrais triplas</a>
+      </article>
+
+      <article class="card">
+        <h3>Graficador de equações polares</h3>
+        <p>
+          Digite <code>r = f(t)</code> usando <code>t</code> no lugar de θ e escolha o intervalo.
+          O graficador converte para <code>x = r cos(t)</code>, <code>y = r sen(t)</code> e traça a curva
+          sobre uma malha polar.
+        </p>
+        <a class="button" href="superficies/graficador_polar.html">Abrir graficador polar</a>
+      </article>
+
+      <article class="card">
+        <h3>Lista — integrais duplas</h3>
+        <p>
+          As 12 integrais da lista atual, com a superfície <code>z=f(x,y)</code> recortada pela região
+          de integração. Inclui retângulos, regiões entre curvas, troca de ordem e coordenadas polares.
+        </p>
+        <a class="button" href="integrais/duplas.html">Abrir visualizações da lista</a>
+      </article>
+
+      <article class="card">
+        <h3>Lista — integrais triplas</h3>
+        <p>
+          Os 12 domínios tridimensionais da lista atual, incluindo caixas, tetraedro, cilindro parabólico,
+          cone, paraboloides e esfera. O interior pode ser colorido pelo integrando ou pela densidade.
+        </p>
+        <a class="button" href="integrais/triplas.html">Abrir visualizações da lista</a>
+      </article>
+
+      <article class="card">
+        <h3>Paraboloide elíptico</h3>
+        <p><code>z = x² + y²</code>. Bom para discutir mínimo local, curvas de nível e simetria.</p>
+        <a class="button" href="superficies/paraboloide.html">Abrir superfície</a>
+      </article>
+
+      <article class="card">
+        <h3>Superfície de sela</h3>
+        <p><code>z = x² - y²</code>. Exemplo clássico de ponto crítico que não é extremo.</p>
+        <a class="button" href="superficies/sela.html">Abrir superfície</a>
+      </article>
+
+      <article class="card">
+        <h3>Plano tangente</h3>
+        <p>Paraboloide com plano tangente em um ponto. Útil para linearização.</p>
+        <a class="button" href="superficies/plano_tangente.html">Abrir superfície</a>
+      </article>
+
+      <article class="card">
+        <h3>Sólido sob uma superfície</h3>
+        <p>Visualização do volume sob <code>z = 4 - x² - y²</code> sobre uma região circular.</p>
+        <a class="button" href="superficies/solido_paraboloide.html">Abrir superfície</a>
+      </article>
+
+      <article class="card">
+        <h3>Campo radial</h3>
+        <p><code>F(x,y,z) = (x,y,z)</code>. Fonte na origem.</p>
+        <a class="button" href="superficies/campo_radial.html">Abrir campo</a>
+      </article>
+
+      <article class="card">
+        <h3>Campo rotacional</h3>
+        <p><code>F(x,y,z) = (-y,x,0)</code>. Giro em torno do eixo z.</p>
+        <a class="button" href="superficies/campo_rotacional_z.html">Abrir campo</a>
+      </article>
+
+      <article class="card">
+        <h3>Campo helicoidal</h3>
+        <p><code>F(x,y,z) = (-y,x,1)</code>. Giro com subida.</p>
+        <a class="button" href="superficies/campo_helicoidal.html">Abrir campo</a>
+      </article>
+
+      <article class="card">
+        <h3>Campo gradiente</h3>
+        <p><code>F = ∇(x² + y² + z²)</code>. Exemplo conservativo.</p>
+        <a class="button" href="superficies/campo_gradiente_quadratico.html">Abrir campo</a>
+      </article>
+    </section>
+
+    <h2>Como isto foi feito</h2>
+    <p>
+      As figuras incluem páginas geradas com Python + Plotly e laboratórios interativos implementados com JavaScript + Plotly.
+      O site pode ser publicado pelo GitHub Pages a partir da pasta <code>docs/</code>.
+    </p>
+  </main>
+</body>
+</html>

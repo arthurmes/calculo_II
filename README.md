@@ -1,4 +1,10 @@
-# Visualizações interativas para Cálculo II
+# Caderno de Matemática Aplicada · Arthur Miranda do Espírito Santo
+
+[Site](https://arthurmes.github.io/calculo_II/) · [Cálculo II](https://arthurmes.github.io/calculo_II/#calculo) · [Laboratório de Burgers](https://arthurmes.github.io/calculo_II/#laboratorio)
+
+O GitHub Pages publica a pasta `docs/` da branch `main`. Edite os textos em `docs/index.html`, os estilos em `docs/assets/caderno.css` e o experimento em `docs/assets/caderno.js`. O índice anterior está em `docs/visualizacoes.html`. A tipografia usa Caveat e Source Serif 4 via Google Fonts, com MathJax 3 para LaTeX.
+
+## Visualizações interativas para Cálculo II
 
 Este repositório reúne laboratórios interativos de Cálculo II, incluindo curvas e campos vetoriais, superfícies, mudanças de coordenadas e integrais. As páginas são publicadas a partir da pasta `docs/` e utilizam:
 
@@ -13,7 +19,7 @@ Este repositório reúne laboratórios interativos de Cálculo II, incluindo cur
 ```text
 .
 ├── docs/
-│   ├── index.html
+│   ├── visualizacoes.html
 │   ├── assets/
 │   │   └── site.css
 │   └── superficies/
