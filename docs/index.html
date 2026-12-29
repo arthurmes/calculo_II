@@ -4,68 +4,102 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Arthur Miranda do Espírito Santo · Matemática Aplicada | UFRGS</title>
 <meta name="description" content="Caderno de Arthur Miranda do Espírito Santo, IME/UFRGS. Visualizações de Cálculo II, métodos numéricos, pesquisa e orientações.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
 <link rel="stylesheet" href="assets/caderno.css">
 <script defer src="assets/caderno.js"></script>
-<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+
 <body>
-<header><a href="#inicio" class="brand"><i>∂</i> Arthur Miranda do Espírito Santo</a><a href="#calculo" class="quick">Cálculo II ↗</a></header>
-<nav aria-label="Índice do caderno"><a href="#inicio">Início</a><a href="#pesquisa">Pesquisa</a><a href="#ensino">Ensino</a><a href="#orientacoes">Orientações</a><a href="#laboratorio">Laboratório virtual</a><a href="#publicacoes">Publicações</a><a href="#sobre">Sobre mim</a></nav>
+<header><a href="#inicio" class="brand">IME <i>/</i> UFRGS</a><a href="#calculo" class="quick">Cálculo II</a></header>
+<nav aria-label="Índice do caderno"><a href="#inicio">Início</a><a href="#pesquisa">Pesquisa</a><a href="#ensino">Ensino</a><a href="#orientacoes">Orientações</a><a href="#laboratorio">Laboratório</a><a href="#publicacoes">Publicações</a><a href="#sobre">Trajetória</a></nav>
 <main>
 <section id="inicio">
-<article><small>UFRGS &nbsp; / &nbsp; IME</small>
+<article><small>Matemática Aplicada</small>
 <h1>Arthur Miranda<br>do Espírito Santo</h1>
-<p class="note">Matemática Aplicada</p>
-<p>Sou professor do Instituto de Matemática e Estatística da Universidade Federal do Rio Grande do Sul. Estudo métodos numéricos para equações diferenciais parciais.</p>
-<p>Uma das perguntas que orientam meu trabalho é como representar, numa malha finita, uma onda que muda de forma e pode até se tornar descontínua.</p>
+<p>Professor adjunto do Departamento de Matemática Pura e Aplicada, Instituto de Matemática e Estatística da Universidade Federal do Rio Grande do Sul.</p>
+<p>Trabalho com análise numérica e simulação de fenômenos de transporte. Investigo métodos de volumes finitos para escoamentos em meios porosos e em águas rasas, com ênfase em formulações lagrangiano-eulerianas, técnicas de relaxação e computação paralela.</p>
+<p>Em colaboração com pesquisadores da Educação, estudo trajetórias escolares a partir dos microdados do Censo Escolar.</p>
 <div class="refs"><a href="mailto:arthurmes@ufrgs.br">E-mail</a><a href="https://lattes.cnpq.br/3410806957586253">Lattes</a><a href="https://orcid.org/0000-0002-2240-5506">ORCID</a><a href="https://github.com/arthurmes">GitHub</a></div></article>
-<article><small>Experimento &nbsp; / &nbsp; 01</small><h2>Como nasce um choque?</h2>
-<svg viewBox="0 0 440 228" role="img" aria-label="Características da equação de Burgers à esquerda alcançam a frente de choque em x igual a t sobre dois. À direita as características são verticais.">
-<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6" fill="none" stroke="currentColor"/></marker></defs>
-<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 192 Q190 190 422 192 M180 208 Q179 99 180 12" marker-end="url(#arrow)"/>
-<path d="M20 191L190 21 M44 191L214 21 M68 191L238 21 M92 191L262 21 M116 191L244 63 M140 191L220 111 M164 191L196 159 M196 191V159 M220 191V111 M244 191V63 M268 191V21 M292 191V21 M316 191V21 M340 191V21 M364 191V21 M388 191V21" opacity=".7"/>
-<path d="M180 191L265 21" stroke="var(--red)" stroke-width="4"/>
-</g><g font-size="23"><text x="419" y="213">x</text><text x="162" y="17">t</text><text x="62" y="217">u = 1</text><text x="294" y="217">u = 0</text><text transform="translate(221 95) rotate(-63)" fill="var(--red)">choque</text></g></svg>
-<p>À esquerda, as características avançam com velocidade 1. À direita, ficam paradas. A frente que as reúne avança com velocidade \(1/2\).</p>
-<a class="go" href="#laboratorio">Testar outros valores →</a>
-<div class="list"><a href="#calculo">Cálculo II · 16 visualizações</a><a href="#pesquisa">Projetos de pesquisa</a></div></article></section>
-<section id="pesquisa"><article><small>Pesquisa / Métodos</small><h2>Leis de conservação</h2>
-<p>Num volume de controle, a variação da quantidade armazenada depende do fluxo pelas fronteiras e das fontes no interior.</p>
-<div class="math">\[ \partial_t U + \nabla\cdot F(U)=S(U,x) \]</div>
-<h3>Volumes finitos</h3><p>Investigo esquemas lagrangiano-eulerianos que acompanham o movimento de fronteiras e projetam as quantidades conservadas de volta à malha fixa.</p>
-<h3>Relaxação e fluxos numéricos</h3><p>Estudo maneiras de aproximar o fluxo entre células, incluindo modelos de relaxação e redes neurais treinadas com soluções de problemas de Riemann.</p></article>
-<article><small>Pesquisa / Aplicações</small><h2>Água em movimento</h2>
-<h3>Canais e lagos</h3><p>Nos modelos de águas rasas, a geometria do fundo influencia a dinâmica. Um teste simples para um método numérico é verificar se uma superfície livre horizontal permanece em repouso sobre um fundo irregular.</p>
-<div class="math">\[ h(x)+b(x)=C,\qquad q(x)=0 \]</div>
-<p>Na modelagem do Guaíba, estudo como passar de dados batimétricos a seções transversais para comparar descrições em uma e duas dimensões.</p>
-<h3>Meios porosos</h3><p>O transporte de fluidos em meios porosos motiva o estudo de fluxos não convexos e de frentes de saturação.</p><a class="go" href="#publicacoes">Ler trabalhos →</a></article></section>
-<section id="ensino"><article><small>Ensino / Graduação</small><h2>Cálculo II</h2><p class="note">MAT01354</p><p>Comece com uma curva no espaço. Varie o parâmetro, observe o vetor velocidade e compare a direção desse vetor com a reta tangente.</p><div class="list"><a href="vetoriais/curvas.html">Funções vetoriais: curvas 2D e 3D</a><a href="vetoriais/campos.html">Campos vetoriais e aplicações na Física</a><a href="superficies/fatias_integrais_duplas.html">Fatias em integrais duplas</a></div><a class="go" href="#calculo">Ver as 16 visualizações →</a></article>
-<article><small>Ensino / Pós-graduação</small><h2>Análise e aproximação</h2><h3>Introdução à Análise Abstrata</h3><p>Espaços normados, operadores lineares e convergência dão uma linguagem comum para discutir aproximações de funções.</p><h3>Uma questão para investigar</h3><p>Desloque um degrau de altura 1 por uma distância \(\varepsilon>0\). A diferença entre os perfis vale 1 apenas num intervalo de comprimento \(\varepsilon\).</p><div class="math">\[\|e\|_1=\varepsilon,\quad \|e\|_2=\sqrt{\varepsilon},\quad \|e\|_\infty=1.\]</div><p>Em que sentido a aproximação melhora quando o deslocamento tende a zero?</p><a class="go" href="#laboratorio">Observar a frente numérica →</a></article></section>
-<section id="calculo"><article><small>MAT01354 / Cálculo II</small><h2>Curvas e superfícies</h2><div class="list"><a href="vetoriais/curvas.html">Funções vetoriais: curvas 2D e 3D</a><a href="vetoriais/campos.html">Campos vetoriais e aplicações na Física</a><a href="superficies/paraboloide.html">Paraboloide elíptico</a><a href="superficies/sela.html">Superfície de sela</a><a href="superficies/plano_tangente.html">Plano tangente</a><a href="superficies/solido_paraboloide.html">Sólido sob uma superfície</a><a href="superficies/campo_radial.html">Campo radial</a><a href="superficies/campo_rotacional_z.html">Campo rotacional</a><a href="superficies/campo_helicoidal.html">Campo helicoidal</a><a href="superficies/campo_gradiente_quadratico.html">Campo gradiente</a></div></article>
-<article><small>MAT01354 / Cálculo II</small><h2>Integração</h2><div class="list"><a href="superficies/fatias_integrais_duplas.html">Fatias em integrais duplas</a><a href="integrais/duplas.html">Lista — integrais duplas</a><a href="superficies/coordenadas_polares.html">Coordenadas polares e superfícies</a><a href="superficies/graficador_polar.html">Graficador de equações polares</a><a href="superficies/coordenadas_cilindricas_esfericas.html">Integrais triplas: cilíndricas e esféricas</a><a href="integrais/triplas.html">Lista — integrais triplas</a></div><h3>Uma sugestão</h3><p>Nas fatias, fixe primeiro \(x\) e depois \(y\). Em qual ordem a descrição da região exige menos subdivisões?</p><a href="visualizacoes.html">Índice com descrições completas ↗</a></article></section>
-<section id="orientacoes"><article><small>Orientações / Graduação</small><h2>Iniciação científica</h2><p>Uma maneira de começar é escolher um problema cuja solução conhecemos e investigar o que a discretização altera.</p><h3>Choques e rarefações</h3><p>Compare as soluções exata e numérica de Burgers. Mantenha o tempo fixo e dobre o número de células. O que acontece com a largura da transição?</p><h3>Ondas em águas rasas</h3><p>Com o ANUGA, uma experiência inicial é perturbar a superfície de uma lagoa retangular e acompanhar a propagação da onda e a conservação do volume.</p><a href="https://anuga.readthedocs.io/">Documentação do ANUGA ↗</a></article>
-<article><small>Orientações / Pós-graduação</small><h2>Projetos de pesquisa</h2><h3>Geometria do Guaíba</h3><p>Como representar uma seção irregular por uma família de trapézios sem perder a relação entre nível da água e área molhada? A questão liga dados reais, geometria e leis de balanço.</p><h3>Métodos numéricos para EDPs</h3><p>Outros temas incluem estabilidade, preservação de equilíbrios, estudos de convergência e implementação paralela de esquemas de volumes finitos.</p><h3>Interesse em orientação?</h3><p>Escreva contando qual é teu curso, que disciplinas já cursaste e que problema gostarias de estudar.</p><a href="mailto:arthurmes@ufrgs.br?subject=Orienta%C3%A7%C3%A3o">arthurmes@ufrgs.br ↗</a></article></section>
-<section id="laboratorio"><article><small>Laboratório virtual / 01</small><h2>Equação de Burgers</h2>
-<div class="math">\[ u_t+\left(\frac{u^2}{2}\right)_x=0 \]</div>
-<p>Em \(t=0\), dois estados constantes se encontram em \(x=0\). Escolha os valores de cada lado.</p>
-<div class="buttons"><button id="shock">Choque</button><button id="fan">Rarefação</button><button id="still">Choque parado</button></div>
-<label>Esquerda <input id="left" type="range" min="-1" max="1" step=".1" value="1"><output id="lo"></output></label>
-<label>Direita <input id="right" type="range" min="-1" max="1" step=".1" value="0"><output id="ro"></output></label>
-<label>Tempo <input id="time" type="range" min="0" max=".75" step=".01" value=".55"><output id="to"></output></label>
-<label>Malha <select id="mesh"><option>40</option><option selected>80</option><option>160</option><option>320</option></select> células</label>
-<p>O esquema de Rusanov usa volumes finitos de primeira ordem, no intervalo [−1, 1], com CFL de até 0,8 e extrapolação constante nas bordas.</p></article>
-<article><small>Problema de Riemann / Perfil</small><h2 id="kind">Choque</h2>
-<svg viewBox="0 0 430 272" id="plot" role="img" aria-label="Perfil de u em função de x"><path d="M30 18V240H410M30 129H410M220 18V240" fill="none" stroke="#827e76" stroke-width="1"/>
-<g font-size="18"><text x="12" y="15">u</text><text x="413" y="245">x</text><text x="10" y="33">1</text><text x="9" y="135">0</text><text x="3" y="234">−1</text><text x="20" y="261">−1</text><text x="215" y="261">0</text><text x="405" y="261">1</text></g>
-<path id="num" fill="none" stroke="var(--red)" stroke-width="3"/><path id="exact" fill="none" stroke="currentColor" stroke-width="2.3" stroke-dasharray="7 4"/></svg>
-<div class="buttons"><b>┄ Exata</b><b style="color:var(--red)">━ Rusanov</b></div><p id="result" aria-live="polite"></p><p id="tip"></p>
-<a href="#calculo">Explorar também os laboratórios de Cálculo II →</a></article></section>
-<section id="publicacoes"><article><small>Publicações / Seleção</small><h2>Artigos</h2>
-<h3>Ciência e Natura</h3><p><a href="https://doi.org/10.5902/2179460X94845" lang="en">A finite volume application of ANN-Flux to scalar conservation laws</a></p><p>Uso de redes neurais na aproximação do fluxo numérico em esquemas do tipo Godunov.</p>
-<h3>Revista UIS Ingenierías · 2018</h3><p><a href="https://doi.org/10.18273/revuin.v17n1-2018018" lang="en">Lagrangian-Eulerian approximation methods for balance laws and hyperbolic conservation laws</a></p><p>Métodos lagrangiano-eulerianos para leis de conservação e problemas com termos de fonte.</p></article>
-<article><small>Publicações / Congressos</small><h2>Trabalhos em eventos</h2><h3>CNMAC · 2026</h3><p><a href="https://proceedings.science/proceedings/cnmac-2026/paper/227051?lang=pt-br">ANN-Flux Method for Solving Nonlinear Scalar Conservation Laws: Primal Aspects</a></p><h3>CNMAC · 2025</h3><p><a href="https://proceedings.science/cnmac-2025/papers/ann-flux-method-for-nonconvex-fluxes-in-riemann-problems?lang=en">ANN-Flux Method for Nonconvex Fluxes in Riemann Problems</a></p><h3>SBMAC</h3><p><a href="https://proceedings.sbmac.emnuvens.com.br/sbmac/article/view/2065">A conservative Lagrangian-Eulerian finite volume approximation method for balance law problems</a></p><a class="go" href="https://lattes.cnpq.br/3410806957586253">Produção completa no Lattes ↗</a></article></section>
-<section id="sobre"><article><small>Sobre mim / Trajetória</small><h2>Arthur Miranda<br>do Espírito Santo</h2><p>Sou professor do Departamento de Matemática Pura e Aplicada do Instituto de Matemática e Estatística da UFRGS, em Porto Alegre.</p><p>Fiz meu doutorado em Matemática Aplicada na Unicamp, onde estudei formulações numéricas conservativas para modelos hiperbólicos com termos de fonte e problemas de transporte.</p><p>Hoje, minha pesquisa reúne análise numérica, modelagem matemática e computação científica. Também trabalho com dados educacionais para investigar trajetórias escolares e desigualdades.</p></article>
-<article><small>Sobre mim / Contato</small><h2>Onde me encontrar</h2><p>Instituto de Matemática e Estatística<br>Universidade Federal do Rio Grande do Sul<br>Porto Alegre, RS · Brasil</p><a class="go" href="mailto:arthurmes@ufrgs.br">arthurmes@ufrgs.br ↗</a><div class="list"><a href="https://lattes.cnpq.br/3410806957586253">Currículo Lattes</a><a href="https://orcid.org/0000-0002-2240-5506">ORCID · 0000-0002-2240-5506</a><a href="https://github.com/arthurmes">GitHub · arthurmes</a><a href="https://github.com/arthurmes/calculo_II">Código deste site</a></div></article></section>
+<article><h2>Atuação acadêmica</h2>
+<h3><a href="#pesquisa">Pesquisa</a></h3><p>Coordeno o projeto <em>Métodos lagrangeano-eulerianos para modelagem hidrodinâmica e sistemas multiescala</em>, iniciado em maio de 2026.</p>
+<h3><a href="#ensino">Ensino</a></h3><p>Na graduação, leciono cálculo, equações diferenciais e elementos finitos. Na pós-graduação, ministro disciplinas de análise e métodos numéricos.</p>
+<h3><a href="#orientacoes">Orientações</a></h3><p>Oriento trabalhos de iniciação científica e de pós-graduação em Matemática Aplicada e colaboro em pesquisas sobre inclusão escolar.</p>
+<div class="list"><a href="#publicacoes">Publicações selecionadas</a><a href="#calculo">Visualizações de Cálculo II</a></div></article>
+</section>
+<section id="pesquisa">
+<article><h2>Matemática aplicada</h2>
+<h3>Modelagem hidrodinâmica e sistemas multiescala</h3><p><small>Coordenação · desde 2026</small>Estudo métodos lagrangiano-eulerianos de volumes finitos para descrever o transporte de fluidos. Em modelos de águas rasas, investigo como incorporar a geometria dos canais e a batimetria sem perder o equilíbrio entre os fluxos e os termos de fonte.</p>
+<h3>Técnicas de relaxação</h3><p><small>Coordenação · 2023–2025</small>O projeto investigou a aproximação de equações hiperbólico-parabólicas com coeficientes descontínuos por sistemas de relaxação. Um dos problemas centrais foi representar, no mesmo modelo, os efeitos da convecção e da difusão.</p>
+<a href="https://doi.org/10.1016/j.cnsns.2024.107967">Artigo sobre relaxação · 2024</a></article>
+<article><h2>Outras linhas de pesquisa</h2>
+<h3>Simulação de reservatórios</h3><p>No CEPETRO da Unicamp, trabalhei no projeto Métodos Multiescala para Simulação de Reservatórios de Petróleo, em colaboração com a USP de São Carlos e a Universidade do Texas em Dallas. O trabalho incluiu a formulação recursiva e a implementação paralela de métodos mistos multiescala.</p>
+<h3>Trajetórias escolares e inclusão</h3><p><small>Pesquisador · desde 2020</small>O projeto sobre a escolarização de estudantes autistas em Porto Alegre acompanha trajetórias entre 2007 e 2019. A análise dos microdados do Censo Escolar considera as relações entre raça, território e condições de acesso e permanência na escola.</p>
+<a href="https://doi.org/10.35786/1645-1384.v24.1134">Artigo sobre acesso à educação básica · 2024</a></article>
+</section>
+<section id="ensino">
+<article><h2>Graduação</h2>
+<h3>2026</h3><p>Cálculo e Geometria Analítica II – A<br>Primeiro e segundo semestres</p>
+<a href="#calculo">Material interativo de Cálculo II</a><h3>2025</h3><p>Equações Diferenciais II<br>Primeiro e segundo semestres</p>
+<h3>2024/2</h3><p>Introdução a Elementos Finitos</p>
+<p class="aside">A disciplina de elementos finitos encerrou em janeiro de 2025.</p></article>
+<article><h2>Pós-graduação</h2>
+<h3>2026/2</h3><p>Introdução à Análise Abstrata</p>
+<h3>Verão de 2026</h3><p>Álgebra Linear<br>Introdução à Análise Real</p>
+<h3>2025/2</h3><p>Sistemas de Equações Diferenciais Ordinárias e Aplicações</p>
+<h3>2025/1</h3><p>Métodos Numéricos para Equações Diferenciais</p>
+<h3>2024/2</h3><p>Tópicos em Equações Diferenciais Parciais</p>
+</article>
+</section>
+<section id="calculo">
+<article><h2>Cálculo II</h2>
+<small>MAT01354 · Curvas e superfícies</small><div class="list"><a href="vetoriais/curvas.html">Funções vetoriais: curvas 2D e 3D</a><a href="vetoriais/campos.html">Campos vetoriais e aplicações na Física</a><a href="superficies/paraboloide.html">Paraboloide elíptico</a><a href="superficies/sela.html">Superfície de sela</a><a href="superficies/plano_tangente.html">Plano tangente</a><a href="superficies/solido_paraboloide.html">Sólido sob uma superfície</a><a href="superficies/campo_radial.html">Campo radial</a><a href="superficies/campo_rotacional_z.html">Campo rotacional</a><a href="superficies/campo_helicoidal.html">Campo helicoidal</a><a href="superficies/campo_gradiente_quadratico.html">Campo gradiente</a></div></article>
+<article><h2>Integração</h2>
+<small>Domínios e coordenadas</small><div class="list"><a href="superficies/fatias_integrais_duplas.html">Fatias em integrais duplas</a><a href="integrais/duplas.html">Lista — integrais duplas</a><a href="superficies/coordenadas_polares.html">Coordenadas polares e superfícies</a><a href="superficies/graficador_polar.html">Graficador de equações polares</a><a href="superficies/coordenadas_cilindricas_esfericas.html">Integrais triplas: cilíndricas e esféricas</a><a href="integrais/triplas.html">Lista — integrais triplas</a></div><p><a href="visualizacoes.html">Índice com as descrições completas</a></p></article>
+</section>
+<section id="orientacoes">
+<article><h2>Dissertações concluídas</h2>
+<h3>Ricardo da Silva Freitas</h3><p><small>Orientação · Matemática Aplicada · 2026</small>Aproximação de soluções em equações de convecção-difusão pelo método Lagrangiano-Euleriano.</p>
+<h3>Marcelo Mokwa de Mello</h3><p><small>Coorientação · Matemática Aplicada · 2026</small><em lang='en'>ANN-Flux method: a deep learning neural network approach for solving nonlinear scalar conservation laws.</em> Orientação de Pedro Henrique de Almeida Konzen.</p>
+<h3>Letícia Araújo Machado de Gonçalves</h3><p><small>Coorientação · Educação · 2025</small>Olhar pelas frestas: um estudo interseccional das trajetórias escolares de estudantes negros autistas na rede de ensino de Porto Alegre. Orientação de Carla Karnoppi Vasques.</p>
+</article>
+<article><h2>Projetos de orientação</h2>
+<h3>José Mauricio Yépez Rojas</h3><p>Formulações numéricas conservativas para simulação de modelos hidrodinâmicos. O trabalho inclui a representação da geometria do Guaíba em modelos de águas rasas.</p>
+<h3>Iniciação científica · 2026–2027</h3><p>Guilherme Alves da Silva estuda a simulação de ondas em águas rasas com o ANUGA.</p>
+<h3>Iniciação científica · trabalhos anteriores</h3><p>Pedro Nizolli Moreira estudou a quimiotaxia por técnicas de relaxação. Carlos Eduardo Santos Feliciano investigou modelos matemáticos em neurociências. Rafael Trevisan Lisboa aplicou um método de volumes finitos às equações de águas rasas.</p>
+<a href="mailto:arthurmes@ufrgs.br?subject=Orienta%C3%A7%C3%A3o">Contato para orientação</a></article>
+</section>
+<section id="laboratorio">
+<article><h2>Laboratório de Cálculo II</h2>
+<h3>Curvas no plano e no espaço</h3><p>Os 20 exemplos permitem variar o parâmetro de uma curva e observar os vetores posição, velocidade e aceleração, a reta tangente e a curvatura.</p>
+<div class="list"><a href="vetoriais/curvas.html">Funções vetoriais: curvas 2D e 3D</a></div><h3>Campos vetoriais</h3><p>Os 24 exemplos incluem campos de forças, gravitação e eletromagnetismo. É possível comparar a direção dos vetores com as linhas integrais.</p>
+<div class="list"><a href="vetoriais/campos.html">Campos vetoriais e aplicações na Física</a></div></article>
+<article><h2>Integrais múltiplas</h2>
+<h3>Integrais duplas</h3><p>Visualize a região de integração no plano e os cortes da superfície nas duas ordens de integração.</p>
+<div class="list"><a href="superficies/fatias_integrais_duplas.html">Fatias em integrais duplas</a><a href="integrais/duplas.html">Lista — integrais duplas</a></div><h3>Integrais triplas</h3><p>Examine os domínios em coordenadas cartesianas, cilíndricas e esféricas e compare as regiões dos 12 exercícios.</p>
+<div class="list"><a href="superficies/coordenadas_cilindricas_esfericas.html">Integrais triplas: cilíndricas e esféricas</a><a href="integrais/triplas.html">Lista — integrais triplas</a></div><a href="#calculo">Todas as 16 visualizações</a></article>
+</section>
+<section id="publicacoes"><article><h2>Métodos numéricos</h2>
+<p class="pub"><a href="https://doi.org/10.5902/2179460X94845">A finite volume application of ANN-Flux to scalar conservation laws</a><small>Ciência e Natura · 48, e94845 · 2026</small></p>
+<p class="pub"><a href="https://doi.org/10.1016/j.cnsns.2024.107967">A relaxation approach to modeling properties of hyperbolic–parabolic type models</a><small>Communications in Nonlinear Science and Numerical Simulation · 133, 107967 · 2024</small></p>
+<p class="pub"><a href="https://doi.org/10.1002/num.22972">Convergence, bounded variation properties and Kruzhkov solution of a fully discrete Lagrangian–Eulerian scheme via weak asymptotic analysis for 1D hyperbolic problems</a><small>Numerical Methods for Partial Differential Equations · publicação online em 2022</small></p>
+<p class="pub"><a href="https://doi.org/10.1016/j.jcp.2022.111681">Recursive formulation and parallel implementation of multiscale mixed methods</a><small>Journal of Computational Physics · 473, 111681 · 2022</small></p>
+<p class="pub"><a href="https://doi.org/10.18273/revuin.v17n1-2018018">Lagrangian-Eulerian approximation methods for balance laws and hyperbolic conservation laws</a><small>Revista UIS Ingenierías · 17 (1) · 2018</small></p>
+<p class="pub"><a href="https://doi.org/10.1016/j.matcom.2016.12.012">A new finite volume approach for transport models and related applications with balancing source terms</a><small>Mathematics and Computers in Simulation · 2017</small></p>
+</article><article><h2>Educação</h2>
+<p class="pub"><a href="https://doi.org/10.35786/1645-1384.v24.1134">Acesso de estudantes autistas à educação básica no Brasil: uma análise a partir do Censo Escolar</a><small>Currículo sem Fronteiras · 24, e1134 · 2024</small></p>
+<p class="pub">Processos inclusivos de estudantes com deficiência intelectual à luz dos microdados do Censo Escolar e dos estudos da deficiência<small>Poiésis · 18, 444–463 · 2024</small></p>
+<h2>Anais de eventos</h2><p class="pub">ANN-Flux method to nonlinear conservation laws flux with two inflection points<small>III ERMAC-SC · Florianópolis · 2026</small></p>
+<p class="pub"><a href="https://proceedings.science/cnmac-2025/papers/ann-flux-method-for-nonconvex-fluxes-in-riemann-problems?lang=en">ANN-Flux method for nonconvex fluxes in Riemann problems</a><small>XLIV CNMAC · Rio de Janeiro · 2025</small></p>
+<a href="https://lattes.cnpq.br/3410806957586253">Produção completa no Currículo Lattes</a></article></section>
+<section id="sobre"><article><h2>Formação acadêmica</h2>
+<h3>2017–2019 · Unicamp</h3><p>Pós-doutorado no Centro de Estudos do Petróleo (CEPETRO), com pesquisa em métodos multiescala para simulação de reservatórios.</p>
+<h3>2017 · Unicamp</h3><p>Doutorado em Matemática Aplicada, sob orientação de Eduardo Cardoso de Abreu. A tese trata de formulações numéricas conservativas para modelos hiperbólicos com termos de fonte e problemas de transporte.</p>
+<h3>2013 · USP</h3><p>Mestrado em Matemática Aplicada.</p>
+<h3>2010 · USP</h3><p>Graduação em Matemática Aplicada e Computacional.</p>
+</article><article><h2>Atuação institucional</h2>
+<p>Desde 2019, sou professor da Universidade Federal do Rio Grande do Sul, em Porto Alegre.</p><h3>Pesquisa e gestão</h3><p>No biênio 2025–2026, exerço a coordenação da Comissão de Pesquisa do IME. Também atuo na coordenação do Comitê Local de Iniciação Científica e integro a Comissão de Diversidade do Instituto.</p>
+<h3>Extensão</h3><p>Coordenei o Programa de Verão 2026 e integrei a comissão coordenadora do V Festival da Matemática – RS. Entre 2016 e 2019, fui professor voluntário e coordenador do Cursinho Popular Lélia Gonzalez, em Campinas.</p>
+<h3>Sociedades científicas</h3><p>Sou membro da Sociedade Brasileira de Matemática Aplicada e Computacional (SBMAC) e da International Society for Porous Media (InterPore).</p>
+<a href="mailto:arthurmes@ufrgs.br">arthurmes@ufrgs.br</a></article></section>
 </main>
 <footer><a id="prev" href="#inicio">←</a><span id="page"></span><a id="next" href="#pesquisa">→</a></footer>
 </body></html>

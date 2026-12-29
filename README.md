@@ -1,8 +1,8 @@
 # Caderno de Matemática Aplicada · Arthur Miranda do Espírito Santo
 
-[Site](https://arthurmes.github.io/calculo_II/) · [Cálculo II](https://arthurmes.github.io/calculo_II/#calculo) · [Laboratório de Burgers](https://arthurmes.github.io/calculo_II/#laboratorio)
+[Site](https://arthurmes.github.io/calculo_II/) · [Cálculo II](https://arthurmes.github.io/calculo_II/#calculo) · [Laboratório de Cálculo II](https://arthurmes.github.io/calculo_II/#laboratorio)
 
-O GitHub Pages publica a pasta `docs/` da branch `main`. Edite os textos em `docs/index.html`, os estilos em `docs/assets/caderno.css` e o experimento em `docs/assets/caderno.js`. O índice anterior está em `docs/visualizacoes.html`. A tipografia usa Caveat e Source Serif 4 via Google Fonts, com MathJax 3 para LaTeX.
+O GitHub Pages publica a pasta `docs/` da branch `main`. Edite os textos em `docs/index.html`, os estilos em `docs/assets/caderno.css` e a navegação em `docs/assets/caderno.js`. O índice anterior está em `docs/visualizacoes.html`. A tipografia usa Caveat e Source Serif 4 via Google Fonts.
 
 ## Visualizações interativas para Cálculo II
 
