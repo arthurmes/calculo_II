@@ -1,3 +1,4 @@
+@font-face{font-family:"Arthur Cursive";src:url("ArthurCursive06-Regular.woff") format("woff");font-display:swap;font-weight:400}
 *{box-sizing:border-box}
 :root{--ink:#232725;--red:#832f3c;--line:#dedbd2;--sub:#5b615d;--ui:Arial,sans-serif}
 body{background:#f3f2ee;color:var(--ink);margin:0 auto;padding:0 3vw 25px;max-width:1220px;font:17px/1.52 "Source Serif 4",Georgia,serif}
@@ -21,11 +22,15 @@ h2{font-size:clamp(26px,2.5vw,34px);padding-bottom:16px;border-bottom:1px solid 
 h3{font-size:21px;margin:24px 0 6px;letter-spacing:-.012em}
 h3 a{color:var(--red)}h3 a:hover{text-decoration:underline}
 small,.aside{display:block;color:var(--sub);font:14px/1.45 var(--ui);margin:7px 0 10px}
-#inicio small{color:var(--red);font:500 28px Caveat,Georgia,serif}
+#inicio small{color:var(--red);font:600 14px/1.4 var(--ui);letter-spacing:.055em}
 p{margin:0 0 16px}.refs{margin-top:30px;font:15px var(--ui)}
 .list{margin:20px 0}.list a{display:block;padding:9px 0;border-bottom:1px solid var(--line)}
 .list a:hover{text-decoration:underline}
 .pub{margin:19px 0}.pub a{text-decoration:none}.pub a:hover{text-decoration:underline}
 footer span{color:var(--sub);font-size:13px}
 @media(max-width:850px){section{display:block;background:none}article+article{border-top:1px solid var(--line)}nav{gap:0 18px;padding:7px 0}nav a{padding:8px 0 5px}article{padding:26px 6%}header{padding:16px 0}body{font-size:16px}footer{gap:5px;font-size:13px}.refs{gap:14px}h1{font-size:clamp(30px,8.5vw,43px)}}
+#inicio h1,.nota{font-family:"Arthur Cursive",Georgia,serif;font-weight:400;letter-spacing:normal;font-variant-ligatures:common-ligatures contextual}
+#inicio h1{font-size:clamp(44px,5.65vw,68px);line-height:1.06}
+.nota{color:var(--red);font-size:clamp(26px,2.35vw,30px);line-height:1.23;margin:0 0 18px}
+@media(max-width:850px){#inicio h1{font-size:min(13.4vw,66px)}}
 @media print{body{background:white}nav,footer{display:none}section{display:block;background:none}main{border:0;box-shadow:none}}
