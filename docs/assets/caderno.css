@@ -33,4 +33,11 @@ footer span{color:var(--sub);font-size:13px}
 #inicio h1{font-size:clamp(44px,5.65vw,68px);line-height:1.06}
 .nota{color:var(--ink);font-size:clamp(26px,2.35vw,30px);line-height:1.23;margin:0 0 18px}
 @media(max-width:850px){#inicio h1{font-size:min(13.4vw,66px)}}
+@media screen and (min-width:851px) and (hover:hover) and (pointer:fine){
+  body{font-size:16px}
+  #inicio h1{font-size:clamp(40px,5vw,60px)}
+  h2{font-size:clamp(24px,2.25vw,30px)}
+  h3{font-size:19px}
+  .nota{font-size:clamp(24px,2.1vw,27px)}
+}
 @media print{body{background:white}nav,footer{display:none}section{display:block;background:none}main{background:white;border:0;box-shadow:none}}
