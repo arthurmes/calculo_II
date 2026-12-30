@@ -1,7 +1,7 @@
 @font-face{font-family:"Arthur Cursive";src:url("ArthurCursive06-Regular.woff") format("woff");font-display:swap;font-weight:400}
 *{box-sizing:border-box}
-:root{--ink:#232725;--red:#832f3c;--line:#dedbd2;--sub:#5b615d;--ui:Arial,sans-serif}
-body{background:#f3f2ee;color:var(--ink);margin:0 auto;padding:0 3vw 25px;max-width:1220px;font:17px/1.52 "Source Serif 4",Georgia,serif}
+:root{--ink:#000;--red:#8b1624;--line:#d6c9b5;--sub:var(--ink);--paper:#fff9ed;--ui:Arial,sans-serif}
+body{background:#e4dccd;color:var(--ink);margin:0 auto;padding:0 3vw 25px;max-width:1220px;font:17px/1.52 "Source Serif 4",Georgia,serif}
 header,nav,footer,.refs{display:flex;align-items:center;flex-wrap:wrap;gap:18px}
 header,footer{justify-content:space-between;padding:23px 0;font:15px var(--ui)}
 .brand{letter-spacing:.09em;font-weight:bold}.brand i{font-weight:400;color:var(--red);padding:0 6px}
@@ -9,10 +9,10 @@ a{color:var(--red);text-decoration:underline;text-decoration-color:#c9b4b6;text-
 a:hover,a:focus-visible{color:#531421;text-decoration-color:currentColor}
 header a,nav a,footer a,.list a,h3 a{text-decoration:none}
 header a:first-child,nav a,h3 a{color:inherit}
-nav{font:15px var(--ui);gap:0 29px;border-top:1px solid #ceccc3}
+nav{font:15px var(--ui);gap:0 29px;border-top:1px solid #b8aa95}
 nav a{padding:16px 0 13px;border-bottom:3px solid transparent}
 nav a[aria-current],nav a:hover{color:var(--red);border-color:currentColor}
-main{box-shadow:0 3px 13px #3027140c;border:1px solid #dad7ce;background:#fffefa}
+main{box-shadow:0 4px 16px #37240c21;border:1px solid #c9bda8;background:var(--paper)}
 section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-height:585px;background:linear-gradient(90deg,transparent 47%,#80684909 49.8%,#80684920 50%,#80684909 50.2%,transparent 53%)}
 section[hidden]{display:none}
 article{padding:clamp(28px,4vw,56px);min-width:0}
@@ -31,6 +31,6 @@ footer span{color:var(--sub);font-size:13px}
 @media(max-width:850px){section{display:block;background:none}article+article{border-top:1px solid var(--line)}nav{gap:0 18px;padding:7px 0}nav a{padding:8px 0 5px}article{padding:26px 6%}header{padding:16px 0}body{font-size:16px}footer{gap:5px;font-size:13px}.refs{gap:14px}h1{font-size:clamp(30px,8.5vw,43px)}}
 #inicio h1,.nota{font-family:"Arthur Cursive",Georgia,serif;font-weight:400;letter-spacing:normal;font-variant-ligatures:common-ligatures contextual}
 #inicio h1{font-size:clamp(44px,5.65vw,68px);line-height:1.06}
-.nota{color:var(--red);font-size:clamp(26px,2.35vw,30px);line-height:1.23;margin:0 0 18px}
+.nota{color:var(--ink);font-size:clamp(26px,2.35vw,30px);line-height:1.23;margin:0 0 18px}
 @media(max-width:850px){#inicio h1{font-size:min(13.4vw,66px)}}
-@media print{body{background:white}nav,footer{display:none}section{display:block;background:none}main{border:0;box-shadow:none}}
+@media print{body{background:white}nav,footer{display:none}section{display:block;background:none}main{background:white;border:0;box-shadow:none}}
