@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" data-pt="visualizacoes.html" data-en="visualizations.html">
+<head>
+  <meta charset="utf-8">
+<link rel="alternate" hreflang="pt-BR" href="visualizacoes.html?lang=pt">
+<link rel="alternate" hreflang="en" href="visualizations.html">
+<style>
+html.locating body{visibility:hidden}
+header .languages{display:inline-flex;gap:9px;align-items:center;font:14px Arial,sans-serif}
+.languages a{color:inherit;text-decoration:none;padding:6px 2px}
+.languages a:hover,.languages a[aria-current]{color:#8b1624;text-decoration:underline;text-underline-offset:4px}
+header .quick{margin-left:auto}
+@media(max-width:420px){body header{gap:10px}header .languages{gap:5px}}
+</style>
+<script src="assets/language.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive Calculus II visualizations</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <main>
+    <header><div style="display:flex;justify-content:space-between;align-items:center"><a href="en.html#calculo">← Calculus II</a><span class="languages" role="group" aria-label="Language"><a href="visualizacoes.html?lang=pt" data-language="pt" lang="pt-BR" aria-label="Português" >PT</a><span aria-hidden="true">/</span><a href="visualizations.html?lang=en" data-language="en" lang="en" aria-label="English" aria-current="true">EN</a></span></div>
+      <h1>Interactive Calculus II visualizations</h1>
+      <p class="lead">Explore vector fields, curves, surfaces and multiple integrals. The guide is in English and the interactive tools are in Portuguese.</p>
+    </header>
+
+    <p class="hint">Drag to rotate a 3D plot. On a touch screen, use one finger to rotate and pinch with two fingers to zoom.</p>
+
+    <section class="grid">
+      <article class="card">
+        <h3>Vector-valued functions in two and three dimensions</h3>
+        <p>Follow 20 curves, from oriented circles and cycloids to a twisted cubic and a torus knot. Vary the parameter to compare position, velocity, acceleration, tangent lines, speed and curvature.</p>
+        <a class="button" href="vetoriais/curvas.html">Explore curves</a>
+      </article>
+
+      <article class="card">
+        <h3>Vector fields and applications in physics</h3>
+        <p>Compare arrows and integral curves in 24 examples in two and three dimensions. Explore gradients, vortices, gravitational fields, electric dipoles and the magnetic field around a wire.</p>
+        <a class="button" href="vetoriais/campos.html">Explore vector fields</a>
+      </article>
+      <article class="card">
+        <h3>Slicing regions in double integrals</h3>
+        <p>Move a slice through the surface z = f(x,y) and its base region. Hold x or y fixed to compare the two orders of integration in examples from Problem Set 4.</p>
+        <a class="button" href="superficies/fatias_integrais_duplas.html">View cross sections</a>
+      </article>
+
+      <article class="card">
+        <h3>Polar coordinates and surfaces</h3>
+        <p>See how (r, θ) maps to (x, y). Explore a sphere, a paraboloid, a cone, a quarter disk, a cone over an off-center circle, a cardioid and a spiral.</p>
+        <a class="button" href="superficies/coordenadas_polares.html">Explore polar coordinates</a>
+      </article>
+
+      <article class="card">
+        <h3>Triple integrals in cylindrical and spherical coordinates</h3>
+        <p>Adjust the radius and angles. Compare the cylindrical volume element r dr dθ dz and the spherical element ρ² sin φ dρ dφ dθ with their Cartesian counterpart.</p>
+        <a class="button" href="superficies/coordenadas_cilindricas_esfericas.html">Explore triple integrals</a>
+      </article>
+
+      <article class="card">
+        <h3>Polar equation plotter</h3>
+        <p>Enter r = f(t) with t in place of θ and choose an interval. The plotter draws x = r cos(t), y = r sin(t) on a polar grid.</p>
+        <a class="button" href="superficies/graficador_polar.html">Plot a polar curve</a>
+      </article>
+
+      <article class="card">
+        <h3>Problem set — double integrals</h3>
+        <p>Study 12 examples with z = f(x,y) restricted to the region of integration. Compare rectangles, regions between curves, changes of order and polar coordinates.</p>
+        <a class="button" href="integrais/duplas.html">View double integrals</a>
+      </article>
+
+      <article class="card">
+        <h3>Problem set — triple integrals</h3>
+        <p>Explore 12 solids including boxes, a tetrahedron, a parabolic cylinder, a cone, paraboloids and a sphere. Color the interior by integrand value or density.</p>
+        <a class="button" href="integrais/triplas.html">View triple integrals</a>
+      </article>
+
+      <article class="card">
+        <h3>Elliptic paraboloid</h3>
+        <p>Use z = x² + y² to study a local minimum, level curves and symmetry.</p>
+        <a class="button" href="superficies/paraboloide.html">View paraboloid</a>
+      </article>
+
+      <article class="card">
+        <h3>Saddle surface</h3>
+        <p>The origin is a critical point of z = x² − y² but is neither a maximum nor a minimum.</p>
+        <a class="button" href="superficies/sela.html">View saddle</a>
+      </article>
+
+      <article class="card">
+        <h3>Tangent plane</h3>
+        <p>Compare a paraboloid with its tangent plane to see how linearization works near the point of contact.</p>
+        <a class="button" href="superficies/plano_tangente.html">View tangent plane</a>
+      </article>
+
+      <article class="card">
+        <h3>Solid under a surface</h3>
+        <p>Explore the volume under z = 4 − x² − y² over a circular region.</p>
+        <a class="button" href="superficies/solido_paraboloide.html">View solid</a>
+      </article>
+
+      <article class="card">
+        <h3>Radial field</h3>
+        <p>The vectors of F(x,y,z) = (x,y,z) point away from the origin.</p>
+        <a class="button" href="superficies/campo_radial.html">View radial field</a>
+      </article>
+
+      <article class="card">
+        <h3>Rotational field</h3>
+        <p>The field F(x,y,z) = (−y,x,0) rotates around the z-axis.</p>
+        <a class="button" href="superficies/campo_rotacional_z.html">View rotational field</a>
+      </article>
+
+      <article class="card">
+        <h3>Helical field</h3>
+        <p>The field F(x,y,z) = (−y,x,1) combines rotation with upward motion.</p>
+        <a class="button" href="superficies/campo_helicoidal.html">View helical field</a>
+      </article>
+
+      <article class="card">
+        <h3>Gradient field</h3>
+        <p>Explore a conservative vector field given by F = ∇(x² + y² + z²).</p>
+        <a class="button" href="superficies/campo_gradiente_quadratico.html">View gradient field</a>
+      </article>
+    </section>
+
+    <h2>How the visualizations work</h2><p>These pages combine plots generated in Python with interactive labs written in JavaScript. Both use Plotly.</p>
+  </main>
+</body>
+</html>

@@ -10,7 +10,7 @@ function openPage(){
     if(link.hash==='#'+(id==='calculo'?'ensino':id))link.setAttribute('aria-current','page');
     else link.removeAttribute('aria-current');
   });
-  const name=p=>p.id==='calculo'?'Cálculo II':nav.find(a=>a.hash==='#'+p.id).textContent;
+  const name=p=>p.id==='calculo'?document.querySelector('.quick').textContent:nav.find(a=>a.hash==='#'+p.id).textContent;
   for(const [key,d] of [['prev',-1],['next',1]]){
     const p=pages[(i+d+pages.length)%pages.length];
     el(key).href='#'+p.id;

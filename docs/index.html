@@ -1,16 +1,27 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-pt="./" data-en="en.html">
 <meta charset="utf-8">
+<link rel="alternate" hreflang="pt-BR" href="./?lang=pt">
+<link rel="alternate" hreflang="en" href="en.html">
+<style>
+html.locating body{visibility:hidden}
+header .languages{display:inline-flex;gap:9px;align-items:center;font:14px Arial,sans-serif}
+.languages a{color:inherit;text-decoration:none;padding:6px 2px}
+.languages a:hover,.languages a[aria-current]{color:#8b1624;text-decoration:underline;text-underline-offset:4px}
+header .quick{margin-left:auto}
+@media(max-width:420px){body header{gap:10px}header .languages{gap:5px}}
+</style>
+<script src="assets/language.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Arthur Miranda do Espírito Santo · Matemática Aplicada | UFRGS</title>
 <meta name="description" content="Caderno de Arthur Miranda do Espírito Santo, IME/UFRGS. Visualizações de Cálculo II, métodos numéricos, pesquisa e orientações.">
 <link rel="preload" href="assets/ArthurCursive06-Regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
 <link rel="stylesheet" href="assets/caderno.css?v=09">
-<script defer src="assets/caderno.js"></script>
+<script defer src="assets/caderno.js?v=10"></script>
 
 <body>
-<header><a href="#inicio" class="brand">IME <i>/</i> UFRGS</a><a href="#calculo" class="quick">Cálculo II</a></header>
+<header><a href="#inicio" class="brand">IME <i>/</i> UFRGS</a><a href="#calculo" class="quick">Cálculo II</a><span class="languages" role="group" aria-label="Idioma"><a href="./?lang=pt" data-language="pt" lang="pt-BR" aria-label="Português" aria-current="true">PT</a><span aria-hidden="true">/</span><a href="en.html?lang=en" data-language="en" lang="en" aria-label="English" >EN</a></span></header>
 <nav aria-label="Índice do caderno"><a href="#inicio">Início</a><a href="#pesquisa">Pesquisa</a><a href="#ensino">Ensino</a><a href="#orientacoes">Orientações</a><a href="#laboratorio">Laboratório</a><a href="#publicacoes">Publicações</a><a href="#sobre">Trajetória</a></nav>
 <main>
 <section id="inicio">

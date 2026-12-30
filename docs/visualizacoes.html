@@ -1,14 +1,25 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-pt="visualizacoes.html" data-en="visualizations.html">
 <head>
   <meta charset="utf-8">
+<link rel="alternate" hreflang="pt-BR" href="visualizacoes.html?lang=pt">
+<link rel="alternate" hreflang="en" href="visualizations.html">
+<style>
+html.locating body{visibility:hidden}
+header .languages{display:inline-flex;gap:9px;align-items:center;font:14px Arial,sans-serif}
+.languages a{color:inherit;text-decoration:none;padding:6px 2px}
+.languages a:hover,.languages a[aria-current]{color:#8b1624;text-decoration:underline;text-underline-offset:4px}
+header .quick{margin-left:auto}
+@media(max-width:420px){body header{gap:10px}header .languages{gap:5px}}
+</style>
+<script src="assets/language.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Visualizações interativas para Cálculo II</title>
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
   <main>
-    <header>
+    <header><div style="display:flex;justify-content:space-between;align-items:center"><a href="./?lang=pt#calculo">← Cálculo II</a><span class="languages" role="group" aria-label="Idioma"><a href="visualizacoes.html?lang=pt" data-language="pt" lang="pt-BR" aria-label="Português" aria-current="true">PT</a><span aria-hidden="true">/</span><a href="visualizations.html?lang=en" data-language="en" lang="en" aria-label="English" >EN</a></span></div>
       <h1>Visualizações interativas para Cálculo II</h1>
       <p class="lead">
         Uma coleção de visualizações interativas para discutir funções vetoriais, campos de forças, gráficos, planos tangentes,
