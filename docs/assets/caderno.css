@@ -48,3 +48,44 @@ footer span{color:var(--sub);font-size:13px}
 .registro figcaption{margin-top:8px;font:14px/1.45 var(--ui)}
 @media(max-width:480px){.perfil,.retrato{margin-left:14px;width:34%}}
 @media print{body{background:white}nav,footer{display:none}section{display:block;background:none}main{background:white;border:0;box-shadow:none}}
+#handwriting{
+  background:none;border:none;border-bottom:2px solid transparent;
+  color:inherit;padding:7px 0 5px;cursor:pointer;font:14px var(--ui)
+}
+#handwriting:not([hidden]){display:inline-flex;gap:5px;align-items:center}
+#handwriting:hover,#handwriting[aria-pressed=true]{color:var(--red);border-color:currentColor}
+@media(max-width:510px){
+  body header{display:grid;grid-template-columns:1fr auto;gap:4px 10px}
+  header .languages{grid-column:2;grid-row:1;justify-self:end}
+  header #handwriting{grid-column:1;grid-row:2;justify-self:start}
+  header .quick{grid-column:2;grid-row:2}
+}
+@media print{#handwriting:not([hidden]){display:none}}
+
+/* Keep Calculus II and its lab in their original type. */
+.handwritten main>section:not(#calculo,#laboratorio) article{
+  font:400 clamp(25px,2.1vw,28px)/1.27 "Arthur Cursive",Georgia,serif;
+  font-synthesis:none;font-variant-ligatures:common-ligatures contextual;
+  overflow-wrap:anywhere;
+  background-image:radial-gradient(circle,#60492830 .65px,transparent .95px);
+  background-size:23px 23px
+}
+.handwritten section:not(#calculo,#laboratorio) :is(h2,h3){
+  font-weight:400;letter-spacing:normal;line-height:1.12;color:var(--red)
+}
+.handwritten section:not(#calculo,#laboratorio) h2{
+  font-size:1.52em;border:0;padding:0;margin-bottom:23px;
+  text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px
+}
+.handwritten section:not(#calculo,#laboratorio) h3{font-size:1.2em;margin:20px 0 7px}
+.handwritten section:not(#calculo,#laboratorio) :is(small,.aside,.registro figcaption){
+  font:inherit;font-size:.88em;line-height:1.2
+}
+.handwritten #inicio small{font:inherit;color:var(--red);letter-spacing:normal}
+.handwritten section:not(#calculo,#laboratorio) em{font-style:normal}
+.handwritten .pub a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:1px}
+.handwritten .pub a:hover{color:var(--red)}
+@media(max-width:480px){
+  .handwritten main>section:not(#calculo,#laboratorio) article{font-size:24px}
+  .handwritten .perfil,.handwritten .retrato{width:30%;margin-left:10px}
+}
