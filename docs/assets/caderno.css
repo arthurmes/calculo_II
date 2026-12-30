@@ -40,4 +40,11 @@ footer span{color:var(--sub);font-size:13px}
   h3{font-size:19px}
   .nota{font-size:clamp(24px,2.1vw,27px)}
 }
+.perfil,.retrato{float:right;width:32%;max-width:152px;height:auto;margin:4px 0 12px 20px}
+.retrato{width:36%;max-width:170px;margin-top:6px}
+.refs{clear:both}
+.registro{margin:24px 0 16px}
+.registro img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:50% 42%}
+.registro figcaption{margin-top:8px;font:14px/1.45 var(--ui)}
+@media(max-width:480px){.perfil,.retrato{margin-left:14px;width:34%}}
 @media print{body{background:white}nav,footer{display:none}section{display:block;background:none}main{background:white;border:0;box-shadow:none}}
