@@ -22,34 +22,3 @@ function openPage(){
 }
 window.addEventListener('hashchange',openPage);
 openPage();
-
-function setupHandwriting() {
-  const button = el('handwriting');
-  const key = 'arthurmes.calculo_II.font';
-  const url = new URL(location.href);
-  let style = url.searchParams.get('fonte');
-  if (style !== 'manuscrita' && style !== 'impressa') {
-    try { style = localStorage.getItem(key); } catch {}
-  }
-  function display(active) {
-    document.documentElement.classList.toggle('handwritten', active);
-    button.setAttribute('aria-pressed', String(active));
-  }
-  display(style === 'manuscrita');
-  button.hidden = false;
-  button.addEventListener('click', () => {
-    const active = button.getAttribute('aria-pressed') !== 'true';
-    display(active);
-    const value = active ? 'manuscrita' : 'impressa';
-    try { localStorage.setItem(key, value); } catch {}
-    const current = new URL(location.href);
-    current.searchParams.set('fonte', value);
-    history.replaceState(history.state, '', current);
-    for (const a of document.querySelectorAll('[data-language]')) {
-      const target = new URL(a.href);
-      target.searchParams.set('fonte', value);
-      a.href = target.href;
-    }
-  });
-}
-setupHandwriting();
