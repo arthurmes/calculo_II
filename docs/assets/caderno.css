@@ -70,3 +70,21 @@ footer span{font-size:12px}
  h2{font-size:21px}
 }
 @media print{body,main{background:white}nav,footer,.languages,.quick{display:none!important}section{display:block}main{border:0;box-shadow:none}}
+
+.subnav{gap:5px 22px;padding:9px 3%;font-size:13px;border:0;border-bottom:1px solid var(--line)}
+.subnav[hidden]{display:none}
+.subnav a{padding:5px 0;border-width:2px}
+.topic{display:grid;grid-template-columns:30% 1fr;gap:5%;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.topic b{display:block;color:var(--red);font-size:17px;font-weight:600;margin-bottom:3px}
+.topic:hover b{text-decoration:underline}
+.topic svg,.plot svg{width:100%;height:auto;display:block}
+.plot{margin:15px 0 20px}
+.plot figcaption,.plot label,.plot output{font:13px/1.45 var(--ui);display:block}
+.plot label{margin:9px 0 2px}
+.plot output{color:var(--red);font-weight:600;margin:4px 0 12px}
+.plot input{width:100%;margin:0;accent-color:var(--red);cursor:pointer}
+.plot svg{font:15px var(--ui);background:#fffdf6;border:1px solid var(--line)}
+@media(max-width:480px){.topic{grid-template-columns:26% 1fr}.topic b{font-size:16px}.subnav{gap:4px 14px}}
+
+.topic span{min-width:0}
+.topic:hover b,.topic:focus-visible b{text-decoration:underline}
