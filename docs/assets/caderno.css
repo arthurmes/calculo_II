@@ -88,3 +88,15 @@ footer span{font-size:12px}
 
 .topic span{min-width:0}
 .topic:hover b,.topic:focus-visible b{text-decoration:underline}
+
+.term{display:flex;gap:6px 12px;flex-wrap:wrap;align-items:baseline;justify-content:space-between;color:var(--red);border-bottom:1px solid var(--line);padding-bottom:5px}
+.term span{font:12px var(--ui);color:var(--ink);letter-spacing:normal}
+.classes{list-style:none;margin:0;padding:0}
+.classes li{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:1px 10px;margin:5px 0}
+.classes small{margin:0;white-space:nowrap}
+.paper{margin:12px 0 20px}
+.paper img{width:100%;height:auto;display:block;cursor:zoom-in}
+.paper figcaption{font:13px/1.5 var(--ui);margin:8px 0}
+.paper figcaption a{display:inline-block}
+.topic img{width:100%}
+@media(max-width:480px){.classes li{display:block;margin:9px 0}.classes small{white-space:normal}}

@@ -31,7 +31,7 @@ const fmt=n=>n.toLocaleString(english?'en-US':'pt-BR',{maximumFractionDigits:3})
 const counts=[56955,63000,63750,69831,70622,81431,95725,114289,139820,176681];
 function drawPlot(box){
   const kind=box.dataset.plot, slider=box.querySelector('input');
-  const mini=!slider, v=mini?({water:3,rock:8,census:2018})[kind]:Number(slider.value);
+  const mini=!slider, v=mini?({water:3,cells:4,channel:5,rock:8,census:2018})[kind]:Number(slider.value);
   const red='#8b1624',blue='#25596b',sand='#d8b884';
   let g='',result='';
   function path(d,fill='none',stroke='none',w=2){
@@ -60,6 +60,28 @@ function drawPlot(box){
     label(25,29,'1');label(25,183,'0');label(133,158,'k₁ = 1');label(329,49,'k₂ = 1/'+v);
     label(230,200,english?'Position':'Posição');label(14,98,'p');
     result='k₁/k₂ = '+v+' · '+(english?'Interface pressure':'Pressão na interface')+' · p = '+fmt(mid)+'     ·     '+(english?'Flux':'Fluxo')+' q = '+fmt(q);
+  }else if(kind==='channel'){
+    // Symmetric trapezoid, bottom width 12 m, bank slope 2H:1V.
+    const y=175-16*v, x=172-16*v;
+    path('M0 20H17L172 175H268L423 20H440V210H0Z',sand);
+    path('M'+x+' '+y+'H'+(440-x)+'L268 175H172Z','#c7dfe2');
+    path('M'+x+' '+y+'H'+(440-x),'none',blue,3);
+    label(220,y-9,'B');if(v>=1.5)label(220,(175+y)/2+5,'A');
+    result='h = '+fmt(v)+' m · B = '+fmt(12+4*v)+' m · A = '+fmt(v*(12+2*v))+' m²';
+  }else if(kind==='cells'){
+    // Illustrative superposition of two normalized Gaussian profiles.
+    const d=v/2;
+    let line='';
+    for(let i=0;i<=400;i++){
+      const x=(i-200)/40;
+      const den=(Math.exp(-((x-d)**2)/2)+Math.exp(-((x+d)**2)/2))/2;
+      line+=(i?'L':'M')+(20+i)+' '+(179-150*den);
+    }
+    path(line+'L420 179H20Z','#d8e9e8');
+    path(line,'none',blue,3);
+    path('M20 179H420','none',red);
+    label(220,200,'x');label(27,25,'ρ');
+    result=(english?'Distance between centers':'Distância entre centros')+' · d = '+fmt(v);
   }else{
     [0,60000,120000,180000].forEach(n=>{
       const y=180-n/1200;
